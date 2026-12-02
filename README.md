@@ -1,5 +1,5 @@
 # Our websites are currently unavailable.
-While our service provider resolves the problem, we can be contacted using the information below
+Until our service provider resolves the problem we can be contacted using the information below
 
 ## Banovallum School
 T: 01507 522 232  
